@@ -22,7 +22,12 @@ print('เมนูตั้งแต่ 50 บาทขึ้นไป:');
 
 
   }
-   
+   void printMenu(String, int menu ){
+     if (menu >= 50) {
+    print('menu: $Map<String, int> menu');
+  }
+
+  }
 
 
 // for (var menu in menu) {
